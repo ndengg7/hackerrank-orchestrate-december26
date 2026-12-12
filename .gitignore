@@ -1,0 +1,13 @@
+# Local environment and build output
+.venv/
+build/
+__pycache__/
+*.pyc
+
+# Submission and transcript artifacts (AGENTS.md: keep out of version control)
+log.txt
+code.zip
+chat_transcript.zip
+agent-trace.zip
+submission-stage/
+/output.csv
